@@ -57,4 +57,13 @@
       </svg>
     </a>
   </div>
+  <div class="container" style="padding-block: 12px; font-size: 12px;">
+    <span>Optional Google Analytics measures visits and site interactions. </span>
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a>
+    @if (analyticsEnabled) {
+      <button type="button" (click)="disableAnalytics()">Disable analytics</button>
+    } @else {
+      <button type="button" (click)="enableAnalytics()">Allow analytics</button>
+    }
+  </div>
 </footer>
